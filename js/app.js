@@ -1051,10 +1051,10 @@
 
     if (topBarEl) {
       topBarEl.classList.toggle('mobile-started', hideHeaderOnSmallScreen);
-      topBarEl.classList.toggle('ai-mode', hideHeaderOnSmallScreen && state.mode === 'ai');
+      topBarEl.classList.toggle('ai-mode', hideHeaderOnSmallScreen && !isPvpOnline);
     }
 
-    if (hideHeaderOnSmallScreen && state.mode === 'ai') {
+    if (hideHeaderOnSmallScreen && !isPvpOnline) {
       if (topPlayerRow && btnMobileMenu && btnMobileMenu.parentElement !== topPlayerRow) {
         topPlayerRow.appendChild(btnMobileMenu);
       }
