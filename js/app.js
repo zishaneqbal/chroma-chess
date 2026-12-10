@@ -224,7 +224,7 @@
       gameoverSubtitle.textContent = `${blackLabel} wins! Lost fewer pieces (${blackCut} vs ${whiteCut}).`;
     } else {
       gameoverBadge.innerHTML = ICON_DRAW;
-      gameoverTitle.textContent = "Time's Up — Draw!";
+      gameoverTitle.textContent = "Time's Up - Draw!";
       gameoverSubtitle.textContent = `Both players lost ${whiteCut} ${whiteCut === 1 ? 'piece' : 'pieces'}.`;
     }
 
@@ -756,7 +756,7 @@
     } else if (status.inCheck) {
       statusDot.classList.add('check');
       statusTitle.textContent = `${turnName} is in Check!`;
-      statusDetail.textContent = 'Protect your king — only check-escaping moves are highlighted.';
+      statusDetail.textContent = 'Protect your king - only check-escaping moves are highlighted.';
     } else {
       statusTitle.textContent = `${turnName} to Move`;
       statusDetail.textContent =

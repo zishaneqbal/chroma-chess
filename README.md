@@ -19,9 +19,9 @@
 
 ### 🤖 Single Player (`vs Computer`)
 - **3 Difficulty Levels**:
-  - **Easy** — Casual beginner play with light tactical awareness.
-  - **Medium** — Curated **Opening Book** + Depth-2 Alpha-Beta search with Piece-Square Tables.
-  - **Hard** — Curated **Opening Book** + Depth-3 Alpha-Beta search + **Quiescence Search** on captures.
+  - **Easy** - Casual beginner play with light tactical awareness.
+  - **Medium** - Curated **Opening Book** + Depth-2 Alpha-Beta search with Piece-Square Tables.
+  - **Hard** - Curated **Opening Book** + Depth-3 Alpha-Beta search + **Quiescence Search** on captures.
 - **Play As White or Black**: Choose your side before the first move; **Play As** and **Difficulty** lock once the game starts (click **New Game** to reset and switch).
 - **Smart Undo**: Available in Computer mode (protects AI's opening White move when playing as Black).
 
@@ -29,7 +29,7 @@
 - **Offline (Same Device)**: Pass-and-play on a single screen.
 - **Online (Cross-Device via Game ID)**:
   - Enter your **player name**, generate a 6-character **Game ID** (one-click copy), and share it with a friend.
-  - Real-time peer-to-peer sync via **WebRTC (`PeerJS`)** — **no backend server required**.
+  - Real-time peer-to-peer sync via **WebRTC (`PeerJS`)** - **no backend server required**.
   - **Live Voice Chat**: Built-in **Mic** & **Speaker** toggles over WebRTC *(requires HTTPS or `localhost`)*.
   - **Quick Reactions**: Send reactions (`Good move! 👏🏻`, `Nice! 👍`, `Okay, Wait a sec 😤`, `Hahahah 🤣`) with a 5-second cooldown.
   - **Match Controls**: **Offer Draw** (Accept/Decline banner) and **Resign** support.
@@ -46,7 +46,7 @@
 ### 🎨 Liquid Glass UI, Audio & Responsiveness
 - **Liquid Glass Design**: Frosted translucent panels with specular rims, animated ambient orbs, and **4 board themes** (**Neon Ocean**, **Sunset Coral**, **Emerald Forest**, **Royal Violet**).
 - **3D Pieces & Animations**: 3D-shaded inline SVG pieces with smooth slide transitions between squares, captured pieces displayed under each player's name, and a **Checkmate confetti** celebration.
-- **44.1kHz PCM-WAV Piece Audio**: Distinct carved-wood & felt-slide sound effects per piece (`P`, `N`, `B`, `R`, `Q`, `K`), captures, castling, check, and game over — played through HTML5 `<audio>` with a silent keep-alive loop for reliable **Bluetooth TWS earbud** playback.
+- **44.1kHz PCM-WAV Piece Audio**: Distinct carved-wood & felt-slide sound effects per piece (`P`, `N`, `B`, `R`, `Q`, `K`), captures, castling, check, and game over - played through HTML5 `<audio>` with a silent keep-alive loop for reliable **Bluetooth TWS earbud** playback.
 - **Session Recovery**: Automatically saves and restores unfinished **AI**, **Offline**, and **Online** games (including auto-reconnecting to the same Game ID) on refresh via `sessionStorage`.
 - **Responsive Mobile & Tablet Layout**: Dedicated right slide-out **Menu** drawer, compact in-game header, and full-width board/bar alignment across phones, tablets, and desktops.
 
