@@ -44,8 +44,8 @@
 - **Full Chess Rules**: Castling (kingside & queenside), En Passant, Pawn Promotion (`Q / R / B / N`), Check, Checkmate, Stalemate, 50-Move Rule, Insufficient Material, and Threefold Repetition.
 
 ### 🎨 Liquid Glass UI, Audio & Responsiveness
-- **Liquid Glass Design**: Frosted translucent panels with specular rims, animated ambient orbs, and **4 board themes** (**Neon Ocean**, **Sunset Coral**, **Emerald Forest**, **Royal Violet**).
-- **3D Pieces & Animations**: 3D-shaded inline SVG pieces with smooth slide transitions between squares, captured pieces displayed under each player's name, and a **Checkmate confetti** celebration.
+- **Dark Optical Liquid Glass Design**: 3-level optical glass panels with XOR-masked prismatic edge rims, specular glare sheen, Aurora Void hairline grid, satin-porcelain active controls, emerald/rose sound accents, and **4 board themes** (**Neon Ocean**, **Sunset Coral**, **Emerald Forest**, **Royal Violet**).
+- **Satin-Porcelain & Obsidian-Titanium 3D Pieces**: Custom 3D-shaded inline SVG chessmen (including a sculpted Staunton soldier pawn) with smooth slide transitions between squares, captured pieces displayed under each player's name, and a **Checkmate confetti** celebration.
 - **44.1kHz PCM-WAV Piece Audio**: Distinct carved-wood & felt-slide sound effects per piece (`P`, `N`, `B`, `R`, `Q`, `K`), captures, castling, check, and game over - played through HTML5 `<audio>` with a silent keep-alive loop for reliable **Bluetooth TWS earbud** playback.
 - **Session Recovery**: Automatically saves and restores unfinished **AI**, **Offline**, and **Online** games (including auto-reconnecting to the same Game ID) on refresh via `sessionStorage`.
 - **Responsive Mobile & Tablet Layout**: Dedicated right slide-out **Menu** drawer, compact in-game header, and full-width board/bar alignment across phones, tablets, and desktops.
@@ -65,7 +65,7 @@ chess/
     ├── engine.js     # Complete chess rules engine & SAN generator
     ├── ai.js         # 3-level AI with opening book & quiescence search
     ├── online.js     # WebRTC (PeerJS) room sync & voice chat manager
-    ├── pieces.js     # 3D-shaded inline SVG chess pieces
+    ├── pieces.js     # Satin-Porcelain & Obsidian-Titanium 3D SVG chess pieces
     ├── sound.js      # 44.1kHz PCM-WAV per-piece audio synthesizer
     └── app.js        # UI controller, timers, animations, and session recovery
 ```
